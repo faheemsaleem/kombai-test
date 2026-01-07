@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ED5A9C;
+  --color-secondary: #f49c1e;
+  --color-accent: #c6c5e1;
+  --color-info: #21abca;
+  --color-success: #b7d158;
+  --color-base-100: #ffffff;
+  --color-base-300: #F5F5F5;
+}
+
+:root {
+  --body-bg: #ffffff;
+  --body-color: #000000;
+  --secondary-font: var(--font-roboto), sans-serif;
+  --primary-font: var(--font-abril), cursive;
+  --tertiary-font: var(--font-montserrat), sans-serif;
+}
+
+@keyframes infinite-scroll-rtl {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes infinite-scroll-ltr {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(0); }
+}
+
+.animate-infinite-scroll-rtl {
+  animation: infinite-scroll-rtl 60s linear infinite;
+}
+
+.animate-infinite-scroll-ltr {
+  animation: infinite-scroll-ltr 60s linear infinite;
+}
+
+body {
+  color: var(--body-color);
+  background-color: var(--body-bg);
+  font-family: var(--secondary-font) !important;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.primary-font {
+  font-family: var(--primary-font) !important;
+}
+
+.secondary-font {
+  font-family: var(--secondary-font) !important;
+}
+
+.tertiary-font {
+  font-family: var(--tertiary-font) !important;
+}
